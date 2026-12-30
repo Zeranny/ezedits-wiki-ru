@@ -1,0 +1,33 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: ezEdits Wiki
+  structure:
+    - type: space
+      key: space-2
+      title: English
+      path: en
+      default: true
+      content:
+        directory: ./en
+        language: en
+    - type: space
+      key: space-3
+      title: Chinese
+      path: zh_cn
+      content:
+        directory: ./zh_cn
+        language: zh
+    - type: space
+      key: space-1
+      title: French
+      path: french
+      content:
+        directory: ./french
+        language: fr
+    - type: space
+      key: space-4
+      title: Russian
+      path: russian
+      draft: true
+      content:
+        directory: ./russian
