@@ -28,6 +28,6 @@ site:
       key: space-4
       title: Russian
       path: russian
-      draft: true
       content:
         directory: ./russian
+        language: ru
